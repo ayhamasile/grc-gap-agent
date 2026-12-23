@@ -1,0 +1,17 @@
+Acme Ltd - Information Security Policy (fictional sample)
+
+1. Access Control
+Every employee has a unique user account. Accounts are disabled when employment ends.
+Passwords must be at least 12 characters. Remote access requires multi-factor authentication.
+
+2. Data Protection
+Company laptops use full disk encryption. Customer data must be handled carefully.
+
+3. Backups
+Servers are backed up every night.
+
+4. Incidents
+Employees should report suspicious emails to the IT department.
+
+5. Training
+New employees receive a security introduction during onboarding.
